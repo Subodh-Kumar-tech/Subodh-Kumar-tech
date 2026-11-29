@@ -7,17 +7,15 @@
  
 *I build secure, thread-safe and well-tested backend systems, from digital wallets to multi-vendor marketplaces.*
  
-<br/>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subodh-kumar-3a34402aa/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://subodhportfoliosde.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subodhkumar31122002@gmail.com)
-![Open to work](https://img.shields.io/badge/Open_to-Java_Developer_Roles-3fb950?style=for-the-badge)
- 
-<br/>
-![Profile Views](https://komarev.com/ghpvc/?username=Subodh-Kumar-tech&label=Profile+Views&color=0e75b6&style=flat-square)
-![Followers](https://img.shields.io/github/followers/Subodh-Kumar-tech?label=Followers&style=flat-square&logo=github)
-![Repos](https://img.shields.io/badge/Public_Repos-7-blue?style=flat-square&logo=github)
- 
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/subodh-kumar-3a34402aa/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff)](https://subodhportfoliosde.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:subodhkumar31122002@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Subodh-Kumar-tech)
+
+🟢 **Open to Java Developer / Backend / Full Stack roles**
+
 </div>
 ---
  
