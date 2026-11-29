@@ -9,12 +9,10 @@
  
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/subodh-kumar-3a34402aa/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff)](https://subodhportfoliosde.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:subodhkumar31122002@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Subodh-Kumar-tech)
-
-🟢 **Open to Java Developer / Backend / Full Stack roles**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subodh-kumar-3a34402aa/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://subodhportfoliosde.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subodhkumar31122002@gmail.com)
+[![Open to Work](https://img.shields.io/badge/Open_to_Work-3fb950?style=for-the-badge)](https://www.linkedin.com/in/subodh-kumar-3a34402aa/)
 
 </div>
 ---
